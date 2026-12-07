@@ -1,3 +1,6 @@
 theme: minima
 title: YSR's Corner
 description: YSR's Corner
+header_pages:
+  - about.md
+  - categories.md
