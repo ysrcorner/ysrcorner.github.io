@@ -13,7 +13,6 @@ I've owned a few consecutive cars, the latest a 2017 Accord V6 Coupe which I lov
   <img src="/motorsports/350z/assets/accordrear.jpeg" alt="Rear of the V6 Accord" width="750">
   <figcaption><sub><em>The V6 Accord Coupe. A blast of a daily driver, but far from a track-oriented car.</em></sub></figcaption>
 </figure>
-<p>&nbsp</p>
 
 Thus, I needed something that can be a great starting platform and also not be constrained by being a daily driver. And so I chose the Z33.
 
@@ -51,7 +50,6 @@ I landed on a solid example: a 2003 DE with 102k miles, 6-speed manual, 2 owners
   <img src="/motorsports/350z/assets/prepurchase350z.jpeg" alt="2003 Nissan 350Z" height="400">
   <figcaption><sub><em>The chosen Z awaiting its new owner and new life.</em></sub></figcaption>
 </figure>
-<p>&nbsp</p>
 
 With some research, it appears the leak can be remedied without a full new steering rack and just a resealed bolt. Even then, a new steering rack is just $350 plus 3-4 hours of labor. It'll still be good to drive with topping up fluid, but for the track we'll want this fixed. The rest of the car looked great aside from old fluids (which we'd be replacing with track-grade stuff anyway) and the interior was in good shape. Sounded like we're all set to go.
 
