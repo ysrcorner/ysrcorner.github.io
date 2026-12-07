@@ -46,7 +46,7 @@ After about a month of browsing, a few rule-outs due to bad inspections coming b
 
 I landed on a solid example: a 2003 DE with 102k miles, 6-speed manual, 2 owners and full maintenance history. The inspection revealed some issues such as scrapes on the rear underside from bottoming out, and slight leak coming from the steering rack on the driver's side. 
 
-<figure align="center">
+<figure style="text-align: center; margin: 1.5em auto;">
   <img src="/assets/images/prepurchase350z.jpeg" alt="2003 Nissan 350Z" height="400">
   <figcaption><sub><em>The chosen Z awaiting its new owner and new life.</em></sub></figcaption>
 </figure>
