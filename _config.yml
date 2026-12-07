@@ -1,6 +1,3 @@
-remote_theme: mmistakes/minimal-mistakes@4.26.2
-plugins:
-  - jekyll-remote-theme
-  - jekyll-include-cache
+theme: jekyll-theme-minimal
 title: YSR's Corner
 description: 
