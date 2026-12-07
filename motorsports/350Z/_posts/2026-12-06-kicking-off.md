@@ -3,7 +3,7 @@ layout: post
 title: "Kicking Things Off with the Nissan 350Z"
 ---
 
-# Kicking Things Off with the Nissan 350Z
+## Kicking Off
 It's time to kick off real race driving with my first track / weekend car. What am I going with? A Nissan 350Z.
 
 I've owned a few consecutive cars, the latest a 2017 Accord V6 Coupe which I love. It's torquey, quick, comfortable, reliable, and fun. However, it's severely nose-heavy, front-wheel drive, and not really engineered to do more than cruise the highways (which it excels at).
