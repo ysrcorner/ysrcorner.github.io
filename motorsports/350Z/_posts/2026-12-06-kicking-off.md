@@ -10,7 +10,7 @@ I've owned a few consecutive cars, the latest a 2017 Accord V6 Coupe which I lov
 
 <figure align="center">
   <img src="assets/accordfront.jpeg" alt="Front of the V6 Accord" width="750">
-  <img src="assets/accordrear.jpeg" alt="Front of the V6 Accord" width="750">
+  <img src="assets/accordrear.jpeg" alt="Rear of the V6 Accord" width="750">
   <figcaption><sub><em>The V6 Accord Coupe. A blast of a daily driver, but far from a track-oriented car.</em></sub></figcaption>
 </figure>
 <p>&nbsp</p>
