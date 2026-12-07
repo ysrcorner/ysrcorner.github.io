@@ -9,8 +9,8 @@ It's time to kick off real race driving with my first track / weekend car. What 
 I've owned a few consecutive cars, the latest a 2017 Accord V6 Coupe which I love. It's torquey, quick, comfortable, reliable, and fun. However, it's severely nose-heavy, front-wheel drive, and not really engineered to do more than cruise the highways (which it excels at).
 
 <figure align="center">
-  <img src="/motorsports/350z/assets/accordfront.jpeg" alt="Front of the V6 Accord" width="750">
-  <img src="/motorsports/350z/assets/accordrear.jpeg" alt="Rear of the V6 Accord" width="750">
+  <img src="/assets/images/accordfront.jpeg" alt="Front of the V6 Accord" width="750">
+  <img src="/assets/images/accordrear.jpeg" alt="Rear of the V6 Accord" width="750">
   <figcaption><sub><em>The V6 Accord Coupe. A blast of a daily driver, but far from a track-oriented car.</em></sub></figcaption>
 </figure>
 
@@ -47,7 +47,7 @@ After about a month of browsing, a few rule-outs due to bad inspections coming b
 I landed on a solid example: a 2003 DE with 102k miles, 6-speed manual, 2 owners and full maintenance history. The inspection revealed some issues such as scrapes on the rear underside from bottoming out, and slight leak coming from the steering rack on the driver's side. 
 
 <figure align="center">
-  <img src="/motorsports/350z/assets/prepurchase350z.jpeg" alt="2003 Nissan 350Z" height="400">
+  <img src="/assets/images/prepurchase350z.jpeg" alt="2003 Nissan 350Z" height="400">
   <figcaption><sub><em>The chosen Z awaiting its new owner and new life.</em></sub></figcaption>
 </figure>
 
