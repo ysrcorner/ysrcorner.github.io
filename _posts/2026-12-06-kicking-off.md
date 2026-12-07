@@ -43,11 +43,11 @@ Plus, it looks great and was a 2000s icon when I was growing up.
 And so here we go.
 
 ## Finding a clean 350Z as a starting point
-Finding a clean example wasn't too difficult (contrary to what FB Marketplace would lead you to think), but it did take some sorting through and some patience. My requirements were: 80-100k miles, no modifications, manual, hardtop. Initially I was focused on only the VQ35HR models (2007-2008) but expanded to DE models (2003-2004) as well. Since I'll be tracking the car, and making improvements anyway, the revised engine and $ premium didn't end up being important to me. Not to mention that the DE version is generally ~150lbs lighter than the HR models. And we like lightweight.
+Finding a clean example wasn't too difficult (contrary to what FB Marketplace would lead you to think), but it did take some sorting through and some patience. My requirements were: 80-100k miles, no modifications, manual, hardtop. Initially I was focused on only the VQ35HR models (2007-2008) but expanded to DE models (2003-2004) as well. Since I'll be tracking the car, and making improvements anyway, the revised engine didn't end up being worth the added cost. Not to mention that the DE version is generally ~150lbs lighter than the HR models. And we like lightweight.
 
 After about a month of browsing, a few rule-outs due to bad inspections coming back, and a seller changing his mind at the last second (don't book flights through Frontier if you like refunds)...
 
-I landed on a solid example: a 2003 DE with 102k miles, 6-speed manual, 2 owners and full maintenance history. The inspection revealed some issues such as scrapes on the rear underside from bottoming out, and slight leak coming from the steering rack on the driver's side. 
+I landed on a solid example: a 2003 DE with 102k miles, 6-speed manual, 2 owners and full maintenance history. The inspection revealed some issues such as scrapes on the rear underside from bottoming out, and a slight leak coming from the steering rack on the driver's side. 
 
 <figure align="center">
   <img src="/assets/images/prepurchase350z.jpeg" alt="2003 Nissan 350Z" height="400">
@@ -58,7 +58,7 @@ With some research, it appears the leak can be remedied without a full new steer
 
 Cue some negotiating with the seller. He was a good sport and we agreed to an adjusted price as well as delivery.
 
-Should be arriving later this week, and after a little bit of line-waiting at the MVD (DMV for non-AZ folks) we'll be on the road. 
+Should be arriving later this week, and after a little bit of standing around at the MVD (DMV for non-AZ folks) we'll be on the road. 
 
 ## Up next
 
