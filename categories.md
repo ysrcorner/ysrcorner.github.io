@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Categories
+title: All Posts by Category
 permalink: /categories/
 ---
 
