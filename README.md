@@ -1,6 +1,3 @@
-
-# ysrcorner.github.io
-
 <html>
   <body>
     <h1>YSR's corner</h1>
